@@ -1,0 +1,66 @@
+/* Whole app background */
+.stApp{
+    background : linear-gradient(
+        135deg,
+        #ffedd5 0%,
+        #fdba74 45%,
+        #f97316 75%,
+        #7c2d12 100%
+    );
+    min-height : 100vh;
+    font-family : 'Segoe UI', sans-serif;
+}
+
+/* Card container for each step */
+.card {
+    background-color : #fff7ed;
+    padding : 25px;
+    color : #3f1d0b;
+    border-radius : 16px;
+    box-shadow : 0 10px 26px rgba(124, 45, 18, 0.25);
+    margin-bottom : 25px;
+}
+
+/* Titles */
+h1, h2, h3 {
+    color: black;   /* YOU ASKED FOR BLACK */
+    font-weight: 700;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #fff7ed;
+}
+
+/* Metric containers */
+div[data-testid="metric-container"] {
+    background-color : #fffbeb;
+    border-radius : 14px;
+    padding : 15px;
+    box-shadow : 0 6px 14px rgba(154, 52, 18, 0.18);
+    color : #431407;
+}
+
+/* Buttons */
+button[kind="primary"] {
+    background-color: #f97316 !important;
+    color: white !important;
+    border-radius: 10px;
+}
+
+/* Prediction result highlight */
+.prediction-box{
+    background : linear-gradient(
+        135deg,
+        #fb7185,
+        #f97316
+    );
+    padding : 22px;
+    border-radius : 14px;
+    text-align : center;
+    font-size : 22px;
+    font-weight : bold;
+    color : #fff7ed;
+    margin-top : 15px;
+    box-shadow : 0 8px 18px rgba(124, 45, 18, 0.3);
+}
